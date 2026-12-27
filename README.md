@@ -1,4 +1,4 @@
-# Hi, I'm Gyeongmin Park (박경민) 👋
+# Hi, I'm Gyeongmin Park 👋
 
 **Mechanical Engineering Undergraduate @ Pusan National University**  
 Bridging **Mechanical Systems & Control** with **Physical AI, Computer Vision, and Edge Computing**.
